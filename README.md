@@ -1,5 +1,5 @@
 # XAUUSD — SMC Precision Entry System
-
+OlYgzl8XkSBb
 > *"Trading opportunities are always coming. Get ready for the next one."*
 
 **Instrument:** XAUUSD only  
